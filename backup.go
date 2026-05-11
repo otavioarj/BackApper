@@ -72,7 +72,7 @@ func doRun(c *Cfg, extra []string) error {
 		notify("Backup failed: "+err.Error(), true)
 		return err
 	}
-	notify("backup completed!", false)
+	notify("Backup completed!", false)
 	return nil
 }
 
